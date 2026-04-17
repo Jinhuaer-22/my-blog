@@ -1,0 +1,62 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, "PingFang SC", sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.7;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+nav { margin-bottom: 20px; }
+nav a {
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+nav a:hover { color: white; }
+
+header h1 { font-size: 2.5em; margin-bottom: 10px; }
+header p  { opacity: 0.7; font-size: 1.1em; }
+
+main { max-width: 720px; margin: 50px auto; padding: 0 20px; }
+
+.post-card {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.post-card h2 a {
+  color: #2c3e50;
+  text-decoration: none;
+  font-size: 1.4em;
+}
+.post-card h2 a:hover { color: #3498db; }
+
+.date { color: #aaa; font-size: 0.85em; margin: 8px 0 12px; }
+
+.read-more {
+  display: inline-block;
+  margin-top: 15px;
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #aaa;
+  font-size: 0.9em;
+}
